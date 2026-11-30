@@ -1,0 +1,15 @@
+{
+  "name": "BARA · Basis Rapor Api",
+  "short_name": "BARA",
+  "description": "Rapor publik pemulihan konsesi pascakarhutla.",
+  "lang": "id",
+  "start_url": "/#/relawan",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBFAF7",
+  "theme_color": "#14213D",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

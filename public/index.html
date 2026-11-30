@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BARA · Basis Rapor Api</title>
+<meta name="description" content="Rapor publik pemulihan konsesi pascakarhutla. Izin, kebakaran, sanksi, dan progres pemulihan dalam satu halaman yang bisa dicek siapa saja.">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" type="image/png" href="/assets/icon-64.png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="BARA · Basis Rapor Api">
+<meta property="og:description" content="Siapa yang memulihkan lahan setelah api padam? Rapor publik per konsesi, diverifikasi dua pemeriksa.">
+<meta property="og:image" content="/assets/icon-512.png">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi halaman</a>
+<div class="demo-bar" role="note"><b>Data simulasi pilot.</b> Nama perusahaan, nomor SK, dan angka di situs ini fiktif, untuk demonstrasi antarmuka.</div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="BARA, ke beranda"><img src="/assets/icon-64.png" width="38" height="38" alt=""><span><b>BARA</b><small>Basis Rapor Api</small></span></a>
+    <nav class="nav" aria-label="Utama">
+      <a href="#/" data-nav="/">Beranda</a>
+      <a href="#/peta" data-nav="/peta">Peta konsesi</a>
+      <a href="#/sensor" data-nav="/sensor">Sensor</a>
+      <a href="#/metodologi" data-nav="/metodologi">Metodologi</a>
+      <a href="#/data" data-nav="/data">Data</a>
+    </nav>
+    <div class="head-end">
+      <details class="menu">
+        <summary class="btn sm" aria-label="Area kerja"><svg class="icon s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="lbl">Area kerja</span></summary>
+        <div class="menu-pop">
+          <a href="#/relawan"><svg class="icon s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg><div><b>Aplikasi relawan</b><span>Rekam bukti lapangan, bahkan tanpa sinyal.</span></div></a>
+          <a href="#/koordinator"><svg class="icon s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>Konsol koordinator</b><span>Antrean verifikasi dua pemeriksa dan log audit.</span></div></a>
+          <a href="#/izin"><svg class="icon s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg><div><b>Portal pemegang izin</b><span>Sanggah temuan dan unggah bukti pemulihan.</span></div></a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">
+  <div class="wrap">
+    <div><div class="logo-tile"><img src="/assets/icon-64.png" alt="Logo BARA"></div><p style="max-width:44ch;font-size:14px">BARA mengubah sanksi kebakaran menjadi catatan yang bisa ditagih. Bara juga berarti api yang masih menyala di bawah abu, seperti gambut yang tampak padam tetapi belum pulih.</p></div>
+    <div><h4>Telusuri</h4><ul><li><a href="#/peta">Peta konsesi</a></li><li><a href="#/sensor">Sensor lahan</a></li><li><a href="#/metodologi">Metodologi</a></li><li><a href="#/data">Unduh data</a></li></ul></div>
+    <div><h4>Proyek</h4><ul><li>Muhammad Yusuf Arrayyan, Universitas Bengkulu</li><li>PRD versi 2.0, 30 November 2026</li><li><a href="https://github.com/YusufArrayyan/BARA">Kode sumber di GitHub</a></li></ul></div>
+  </div>
+  <div class="wrap legal">Rapor ini mencatat pemulihan, bukan penyebab kebakaran. Data pilot bersifat simulasi.</div>
+</footer>
+<noscript><p style="padding:24px">BARA membutuhkan JavaScript untuk menampilkan peta dan rapor.</p></noscript>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

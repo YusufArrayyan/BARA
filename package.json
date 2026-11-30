@@ -1,0 +1,26 @@
+{
+  "name": "bara",
+  "version": "2.0.0",
+  "description": "BARA (Basis Rapor Api): rapor publik pemulihan konsesi pascakarhutla, dengan aplikasi relawan PWA dan integrasi sensor IoT.",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "Muhammad Yusuf Arrayyan",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource/source-serif-4": "^5.3.1"
+  }
+}

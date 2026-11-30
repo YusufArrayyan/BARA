@@ -1,0 +1,19 @@
+# Render Blueprint untuk BARA (Basis Rapor Api).
+# Cara pakai: Render Dashboard > New > Blueprint > pilih repositori ini > isi "Blueprint Path" dengan blueprint.yaml
+# (berkas render.yaml berisi salinan identik agar Render menemukannya otomatis).
+services:
+  - type: web
+    name: bara
+    runtime: node
+    plan: free
+    region: singapore          # terdekat dengan Indonesia
+    branch: main
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: IOT_API_KEY       # kunci yang dipakai gateway sensor pada header x-api-key
+        generateValue: true
